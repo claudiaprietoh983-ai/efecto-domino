@@ -1,0 +1,2 @@
+# efecto-domino
+Cierre
